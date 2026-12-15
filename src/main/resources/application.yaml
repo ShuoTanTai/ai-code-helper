@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: ai-code-helper
+  profiles:
+    active: local
+
+langchain4j:
+  open-ai:
+    chat-model:
+      model_name: qwen4-max
+      api-key: ${DASHSCOPE_API_KEY}
+      base-url: https://llm-dz20wansw5jhi533.cn-beijing.maas.aliyuncs.com/compatible-mode/v1
+
+
+
